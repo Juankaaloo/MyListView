@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="18dp">
+
+    <!-- Cabecera con logo y texto -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#F5F5F5"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+
+        <!-- Imagen del logo -->
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="80dp"
+            android:layout_height="50dp"
+            android:src="@drawable/logo_jk_transparent"
+            android:contentDescription="@string/app_name"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Titulo -->
+        <TextView
+            android:id="@+id/cabecera"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:text="BRAND STORE"
+            android:textColor="#141211"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textAllCaps="true" />
+    </LinearLayout>
+
+    <!-- Lista principal -->
+    <ListView
+        android:id="@+id/lista"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#141211"
+        android:dividerHeight="1dp"
+        android:background="#F5F5F5" />
+
+    <!-- Pie de página -->
+    <TextView
+        android:id="@+id/textoInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:background="#F5F5F5"
+        android:text="Comprar"
+        android:textColor="#141211"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:textSize="14sp" />
+
+</LinearLayout>
